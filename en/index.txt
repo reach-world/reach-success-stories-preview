@@ -1,0 +1,35 @@
+1:"$Sreact.fragment"
+2:"/reach-success-stories-preview/_next/static/chunks/12zzghlqdi8c5.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+a:I[97367,["$2"],"OutletBoundary"]
+b:"$Sreact.suspense"
+d:"ViewportBoundary"
+e:I[97367,["$2"],"$d"]
+10:"MetadataBoundary"
+11:I[97367,["$2"],"$10"]
+13:I[68027,[],"default",1]
+:HL["/reach-success-stories-preview/_next/static/chunks/066d511rp6hzu.css","style"]
+:HL["/reach-success-stories-preview/_next/static/media/4fb4363ca5982ca4-s.p.40_3w74kn95bo.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/reach-success-stories-preview/_next/static/media/51038ad943701fbc.p.0g1n-t9ppwqrh.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/reach-success-stories-preview/_next/static/media/798d67c6e9c35d55.p.3p7_ta087555u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/reach-success-stories-preview/_next/static/media/f9a7f4f17784fbaa-s.p.08tn9snzkmifr.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+5:X
+8:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L9",[["$","script","script-0",{"src":"/reach-success-stories-preview/_next/static/chunks/2hmigo37b_5ui.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/reach-success-stories-preview/_next/static/chunks/3m_6wzdycj8kj.js","async":true,"nonce":"$undefined"}]],["$","$La",null,{"children":["$","$b",null,{"name":"Next.MetadataOutlet","children":"$@c"}]}]]}],"p":false,"v":null}}]]
+6:[["children",{"s":{"n":"lang","t":"d","k":"en","s":[]},"h":131600,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/reach-success-stories-preview/_next/static/chunks/066d511rp6hzu.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","en",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$Le",null,{"children":"$Lf"}],["$","$L11",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$b",null,{"name":"Next.Metadata","children":"$L12"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$13",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"5wiQegZqg7x8jf0bV9nhG"}
+14:"/reach-success-stories-preview/_next/static/chunks/2hmigo37b_5ui.js"
+15:"/reach-success-stories-preview/_next/static/chunks/3m_6wzdycj8kj.js"
+16:I[61564,["$14","$15"],"Hero"]
+17:I[29149,["$14","$15"],"GlobeJourney"]
+18:I[87823,["$14","$15"],"Stats"]
+19:I[15599,["$14","$15"],"Licences"]
+1a:I[11805,["$14","$15"],"Stories"]
+1b:I[84932,["$14","$15"],"Clients"]
+5:C
+7:["$","html",null,{"lang":"en","dir":"ltr","className":"RrQDYa_variable YpXa5G_variable","children":["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]}]
+9:["$","main",null,{"children":[["$","$L16",null,{"lang":"en"}],["$","$L17",null,{"lang":"en"}],["$","$L18",null,{"lang":"en"}],["$","div",null,{"className":"after-journey","children":[["$","$L19",null,{"lang":"en"}],["$","$L1a",null,{"lang":"en"}],["$","$L1b",null,{"lang":"en"}]]}]]}]
+f:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+1c:I[27201,["$2"],"IconMark"]
+c:null
+12:[["$","title","0",{"children":"Success stories and partners of Reach Immigration"}],["$","meta","1",{"name":"robots","content":"noindex, nofollow"}],["$","link","2",{"rel":"icon","href":"/reach-success-stories-preview/icon.png?icon.1td-1_li9w8e8.png","sizes":"512x512","type":"image/png"}],["$","$L1c","3",{}]]
